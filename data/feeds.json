@@ -1,6 +1,72 @@
 {
-  "generated_at": "2026-11-29T15:17:10.145207Z",
+  "generated_at": "2026-11-30T18:44:30.693169Z",
   "items": [
+    {
+      "id": "ef961ba05383876ac9ead91854ca67697a96637c",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub Blog",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "published": "2026-11-30T17:30:00Z",
+      "image": "https://github.blog/wp-content/uploads/2026/11/mixing-benefit-critical-budget.png?resize=1024%2C559"
+    },
+    {
+      "id": "9c40f6876e375826d8258824e18e109ea54dfed4",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub Blog",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on...",
+      "published": "2026-11-30T16:00:00Z",
+      "image": "https://github.blog/wp-content/uploads/2026/11/pvr-adoption-over-time.png?resize=1024%2C576"
+    },
+    {
+      "id": "3febadef94d382b9e0826da642f12bfa9ec0eaa3",
+      "title": "– Foreløpig er det juniorene som betaler for KI",
+      "link": "https://www.kode24.no/artikkel/forelopig-er-det-juniorene-som-betaler-for-ki/279275",
+      "source": "Kode24",
+      "summary": "Juniorer sliter med å få jobb, og seniorer er redde for jobben sin. Men virksomheter kan ta andre valg enn å kutte i ansatte, mener Henrik Holum i Bspoke.",
+      "published": "2026-11-30T13:05:04Z"
+    },
+    {
+      "id": "d499c006602e697a820c151b37d88d08952b1d61",
+      "title": "SAP vurderer å kutte 10.000 ansatte",
+      "link": "https://www.kode24.no/artikkel/sap-vurderer-a-kutte-10000-ansatte/279857",
+      "source": "Kode24",
+      "summary": "Programvareselskapet SAP forbereder bemanningskutt i forbindelse med KI.",
+      "published": "2026-11-30T10:48:58Z"
+    },
+    {
+      "id": "cb0e1722f1fcf9a10d66fc02463221e86df91f1f",
+      "title": "Porter GTA 6 til PC med KI og lekka filer",
+      "link": "https://www.kode24.no/artikkel/porter-gta-6-til-pc-med-ki-og-lekka-filer/279845",
+      "source": "Kode24",
+      "summary": "– Hvis et så stort spill som GTA VI kan bli gjenskapt, hva betyr det for alle andre?",
+      "published": "2026-11-30T09:10:50Z"
+    },
+    {
+      "id": "ff287dde2aec2863266a534b3d7892125bdc1264",
+      "title": "Dyrere å bruke KI på nynorsk enn bokmål",
+      "link": "https://www.kode24.no/artikkel/dyrere-a-bruke-ki-pa-nynorsk-enn-bokmal/279604",
+      "source": "Kode24",
+      "summary": "En tekst skrevet på nynorsk kan koste over 6 prosent flere tokens enn samme tekst på bokmål, viser flere målinger. Grunnen er tokenizerne.",
+      "published": "2026-11-30T09:07:25Z"
+    },
+    {
+      "id": "06affd0271238e9bf1d89ca2a29e2e5d176f3c81",
+      "title": "Bare 4 prosent vil snakke med chatbot på kundeservice",
+      "link": "https://www.kode24.no/artikkel/bare-4-prosent-vil-snakke-med-chatbot-pa-kundeservice/279833",
+      "source": "Kode24",
+      "summary": "Nå foreslår Forbrukerrådet en lovfestet rett til å møte mennesker på kundeservice.",
+      "published": "2026-11-30T07:32:08Z"
+    },
+    {
+      "id": "a7efff3e1b099316c08228e537ff631d91989e0f",
+      "title": "– Bruk KI for å beskytte dere mot angripere som bruker KI!",
+      "link": "https://www.kode24.no/artikkel/bruk-ki-for-a-beskytte-dere-mot-angripere-som-bruker-ki/279606",
+      "source": "Kode24",
+      "summary": "– Skal vi som utvikler og drifter systemene holde tritt, må vi bruke KI like aktivt som angriperne gjør, skriver Ida Ryland.",
+      "published": "2026-11-30T04:00:00Z"
+    },
     {
       "id": "aa2a0e59f8ac23e965aa08f42cdca731eb96b61e",
       "title": "NSM skal ansette 50 personer: – Betydelig løft",
@@ -130,54 +196,6 @@
       "published": "2026-11-25T14:16:48Z"
     },
     {
-      "id": "cc25936ff6ee5b38511a6db7a88fd1c704657d9f",
-      "title": "Tidal forbyr KI-musikk. Fjerner millioner av låter",
-      "link": "https://www.kode24.no/artikkel/tidal-forbyr-ki-musikk-fjerner-millioner-av-later/279502",
-      "source": "Kode24",
-      "summary": "Musikkstrømmetjenesten Tidal, som for flere har vært et alternativ til Spotify, tar nå grep mot KI-generert musikk. Fra og med 9. desember blir det forbudt med KI-låter.",
-      "published": "2026-11-25T12:26:43Z"
-    },
-    {
-      "id": "78633035d8350dfabdced8569687b9853b4c3ee3",
-      "title": "Advarer: Hackere trenger ikke avanserte verktøy lenger",
-      "link": "https://www.kode24.no/artikkel/advarer-hackere-trenger-ikke-avanserte-verktoy-lenger/279457",
-      "source": "Kode24",
-      "summary": "En hacker i Romania brukte en åpen KI-agent, en nettleser og en vanlig Mac for å finne en tilgangsnøkkel hos et finansselskap på under seks minutter. Britiske myndigheter og FBI advarer om superkjappe KI-verktøy.",
-      "published": "2026-11-25T12:00:00Z"
-    },
-    {
-      "id": "46c4ac843c43b5cdf90e195a7f90cb1464873a93",
-      "title": "Løfter fram alternativer til Microsoft: – Vet du bare om én ting, velger du den",
-      "link": "https://www.kode24.no/artikkel/lofter-fram-alternativer-til-microsoft-vet-du-bare-om-en-ting-velger-du-den/279268",
-      "source": "Kode24",
-      "summary": "– Poenget er ikke «Europa mot USA». Næringslivet trenger flere alternativer, sier Endre Dingsør i Virke.",
-      "published": "2026-11-25T10:26:41Z"
-    },
-    {
-      "id": "9297a22949188b8c8bcf557a2c3eaae7710feb13",
-      "title": "SoMe-aldersgrense funka ikke. Nå strammer Australia inn enda mer",
-      "link": "https://www.kode24.no/artikkel/some-aldersgrense-funka-ikke-na-strammer-australia-inn-enda-mer/279430",
-      "source": "Kode24",
-      "summary": "En ny lov er vedtatt i Australia som pålegger sosiale medie-plattformer å fjerne skadelig innhold og funksjoner.",
-      "published": "2026-11-25T08:43:26Z"
-    },
-    {
-      "id": "1babd7389629e0df28acb933fb173b9965f8fd88",
-      "title": "Kortvarig Nvidia-fest: KI-frykten tilbake på børsene",
-      "link": "https://www.kode24.no/artikkel/kortvarig-nvidia-fest-ki-frykten-tilbake-pa-borsene/279405",
-      "source": "Kode24",
-      "summary": "Uro rundt KI-selskapene på Wall Street påvirker handelen i Asia. De fleste asiatiske børsene falt fra start onsdag.",
-      "published": "2026-11-25T07:59:01Z"
-    },
-    {
-      "id": "26a1c8bae220a49c5c7c31eb22410fabe17d111e",
-      "title": "Lytta hjelper utviklere med kjærlighetslivet",
-      "link": "https://www.kode24.no/artikkel/lytta-hjelper-utviklere-med-kjaerlighetslivet/278932",
-      "source": "Kode24",
-      "summary": "– Forholdene våre testes av sluttbrukeren, reviewes av vennene deres, deployes rett i produksjon og får post-mortem etter bruddet, skriver Villu Sepman. Så han lagde appen Lytta.",
-      "published": "2026-11-25T04:00:00Z"
-    },
-    {
       "id": "b1a95c2c8264c1362bac1b78befe5d5784f94765",
       "title": "These are the gifts developers will actually want",
       "link": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
@@ -230,14 +248,6 @@
       "published": "2026-11-12T22:54:52Z"
     },
     {
-      "id": "3d25d5c539161fb6b246f61ede6332a32afb77c9",
-      "title": "Git security vulnerabilities announced",
-      "link": "https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/",
-      "source": "GitHub Blog",
-      "summary": "Git is releasing updates addressing six security vulnerabilities affecting clones, reference handling, merges, binary patches, and imports. Here is what users need to know. The post Git security vulnerabilities announced appeared first on The GitHub Blog.",
-      "published": "2026-11-10T18:00:00Z"
-    },
-    {
       "id": "ce9049d4911a18c8a213ae55b3901a5b1be3ecc6",
       "title": "Go Turns 17",
       "link": "https://go.dev/blog/17years",
@@ -245,14 +255,6 @@
       "summary": "Happy Birthday, Go!",
       "published": "2026-11-10T00:00:00Z",
       "image": "https://go.dev/blog/17years/go17.png"
-    },
-    {
-      "id": "b60d1ad958a341df2bd326fbbaee8653aa51d815",
-      "title": "Beyond code generation: A developer’s guide to agentic engineering",
-      "link": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
-      "source": "GitHub Blog",
-      "summary": "Writing code got faster. The work around it didn't. See how you can plan, write code, review changes, and investigate production issues with GitHub Copilot, and what work still needs your judgment. The post Beyond code generation: A developer’s guide to agentic engineering appeared first on The...",
-      "published": "2026-11-06T22:15:59Z"
     },
     {
       "id": "6543454a201d076b37b1eab5bc43c35d13fb4cbb",
