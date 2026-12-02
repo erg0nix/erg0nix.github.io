@@ -1,23 +1,71 @@
 {
-  "generated_at": "2026-11-30T18:44:30.693169Z",
+  "generated_at": "2026-12-02T01:40:52.003013Z",
   "items": [
     {
-      "id": "ef961ba05383876ac9ead91854ca67697a96637c",
+      "id": "23779e2ed9ec069016765b657b45c866750f7149",
+      "title": "Her er årets jule­kalendere for norske utviklere 2026",
+      "link": "https://www.kode24.no/artikkel/her-er-arets-julekalendere-for-norske-utviklere-2026/279881",
+      "source": "Kode24",
+      "summary": "PST er med igjen for første gang siden 2023, og annonserer hos Finn etter alvebetjenter. Kunstig intelligens er en gjenganger i flere av årets kalendere.",
+      "published": "2026-12-01T12:30:33Z"
+    },
+    {
+      "id": "014be3d4412803e269cff9f5f8fc879dfb5c6dac",
+      "title": "Krypto tok 45 prosent av strømmen i norske datasentre",
+      "link": "https://www.kode24.no/artikkel/krypto-tok-45-prosent-av-strommen-i-norske-datasentre/279992",
+      "source": "Kode24",
+      "summary": "Derfor vil også politikerne begrense strømforbruket.",
+      "published": "2026-12-01T10:40:42Z"
+    },
+    {
+      "id": "5f4d97808840d019e6d170eaa0ae97052f936636",
+      "title": "Cursor endrer navn til Grok Build",
+      "link": "https://www.kode24.no/artikkel/cursor-endrer-navn-til-grok-build/279915",
+      "source": "Kode24",
+      "summary": "Grok og Grok Build blir nå søsterprodukter i samme familie. Selskapet vil likevel understreke at produktene ikke er det samme.",
+      "published": "2026-12-01T10:27:59Z"
+    },
+    {
+      "id": "fe3c295c149da738ffdab5fa79cda08586b969a6",
+      "title": "Kino-sider hacket, advarer mot svindel­",
+      "link": "https://www.kode24.no/artikkel/kino-sider-hacket-advarer-mot-svindel/279925",
+      "source": "Kode24",
+      "summary": "Angripere hacka Filmgrail og fikk tilgang til informasjon om tusenvis av norske kinogåere. Datatilsynet minner om å ha rutiner på plass for å sikre personvernet.",
+      "published": "2026-12-01T09:51:40Z"
+    },
+    {
+      "id": "c7cd4da5550a5925b6dc63d5a2bc4f3fbeb178ad",
+      "title": "NorgesGruppen skriver om appene sine til native",
+      "link": "https://www.kode24.no/artikkel/norgesgruppen-skriver-om-appene-sine-til-native/279927",
+      "source": "Kode24",
+      "summary": "Det som før var en luksus mange valgte bort, skal nå være mer gjennomførbart, med KI.",
+      "published": "2026-12-01T08:13:49Z"
+    },
+    {
+      "id": "0d9826e6d01a84efe9f3287bcd505fa8b024b363",
+      "title": "kode24s julekalender 2026: Har bytta ut alle ansatte med KI",
+      "link": "https://www.kode24.no/artikkel/kode24s-julekalender-2026-har-bytta-ut-alle-ansatte-med-ki/279897",
+      "source": "Kode24",
+      "summary": "Grenlands-selskapet har sparka alle konsulentene og erstatta dem med agenter. Men de setter seg stadig fast, og direktøren på juleferie trenger din hjelp.",
+      "published": "2026-12-01T04:00:00Z"
+    },
+    {
+      "id": "5ae7a4f918b7eaf1d82ab67ba68404fc4ae5a2e0",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "source": "GitHub Blog",
       "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
       "published": "2026-11-30T17:30:00Z",
-      "image": "https://github.blog/wp-content/uploads/2026/11/mixing-benefit-critical-budget.png?resize=1024%2C559"
+      "image": "https://blog.github.com/wp-content/uploads/2026/11/mixing-benefit-critical-budget.png"
     },
     {
-      "id": "9c40f6876e375826d8258824e18e109ea54dfed4",
+      "id": "d44bffc6305dec8582dbc0f19099a2547762145d",
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "source": "GitHub Blog",
       "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on...",
       "published": "2026-11-30T16:00:00Z",
-      "image": "https://github.blog/wp-content/uploads/2026/11/pvr-adoption-over-time.png?resize=1024%2C576"
+      "image": "https://blog.github.com/wp-content/uploads/2026/11/pvr-adoption-over-time.png"
     },
     {
       "id": "3febadef94d382b9e0826da642f12bfa9ec0eaa3",
@@ -132,117 +180,71 @@
       "published": "2026-11-26T12:29:44Z"
     },
     {
-      "id": "44fb38176c0aab393ae026c5e0f225232559701f",
-      "title": "Ekspert sår tvil om Fifa-hackergruppe",
-      "link": "https://www.kode24.no/artikkel/ekspert-sar-tvil-om-fifa-hackergruppe/279639",
-      "source": "Kode24",
-      "summary": "Det internasjonale fotballforbundet (Fifa) bekrefter at de har blitt utsatt for et dataangrep. Sikkerhetsekspert Lars Eirik Berg er i tvil om gruppa som tok på seg ansvaret.",
-      "published": "2026-11-26T11:50:12Z"
-    },
-    {
-      "id": "66133b8dd2ebfdd579df86938a4ef81ec6882c38",
-      "title": "Savner du flyt­sonen? Prøv å håndkode på fritida!",
-      "link": "https://www.kode24.no/artikkel/savner-du-flytsonen-prov-a-handkode-pa-fritida/279176",
-      "source": "Kode24",
-      "summary": "– Når stadig mer av koden jeg leverer på jobben skrives av AI, var det deilig å kode litt for hånd igjen, forteller Kurt Lekanger.",
-      "published": "2026-11-26T11:30:00Z"
-    },
-    {
-      "id": "9ae684661b641521f4070d9c45d779275ebf143e",
-      "title": "Viste fram USA-alternativer: Får ros av regjeringen",
-      "link": "https://www.kode24.no/artikkel/viste-fram-usa-alternativer-far-ros-av-regjeringen/279450",
-      "source": "Kode24",
-      "summary": "– Det er en utfordring at mange virksomheter er avhengige av de samme leverandørene. Det gjør oss sårbare, sier statssekretær Ola Pedersen til kode24.",
-      "published": "2026-11-26T09:30:00Z"
-    },
-    {
-      "id": "9c71f6d8212a252ea52b4f351a2c504b1d498d7c",
-      "title": "Musk får skyte opp 1 million datasenter-satellitter",
-      "link": "https://www.kode24.no/artikkel/musk-far-skyte-opp-1-million-datasenter-satellitter/279575",
-      "source": "Kode24",
-      "summary": "Amerikanske myndigheter har gitt SpaceX tillatelse til å sende en million satellitter opp i verdensrommet for å etablere datasentre der.",
-      "published": "2026-11-26T07:45:31Z"
-    },
-    {
-      "id": "dbbb4ebf538781e2f78f4ef29191e2f24dc58731",
-      "title": "Startet ­barsels­gruppe for KI-interesserte: – Her får vi skrudd på hjernen",
-      "link": "https://www.kode24.no/artikkel/startet-barselsgruppe-for-ki-interesserte-her-far-vi-skrudd-pa-hjernen/279492",
-      "source": "Kode24",
-      "summary": "Tora Gjengset har tatt initiativ til en møteplass for foreldre som vil lære mer om KI. – Det finnes masse barselstilbud, men dette tror jeg er noe nytt.",
-      "published": "2026-11-26T04:00:00Z"
-    },
-    {
-      "id": "557abf555abb4bb161f374bbb56f65429e9db8af",
+      "id": "7fe89bdcdca06801a33ab8243ae853ee7117b9d5",
       "title": "Art of play in the age of AI",
-      "link": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
       "source": "GitHub Blog",
-      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
-      "published": "2026-11-25T16:00:00Z"
+      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
+      "published": "2026-11-25T16:00:00Z",
+      "image": "https://i.ytimg.com/vi/FAjvVlHRfy8/hqdefault.jpg"
     },
     {
-      "id": "1a98b636630df16fbcede36226c16bc8bf6133ef",
+      "id": "c75d249f96deb8330db51c50522d3ce7e48a821a",
       "title": "How to choose the next safe step in application modernization",
-      "link": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "source": "GitHub Blog",
       "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
       "published": "2026-11-25T15:00:00Z"
     },
     {
-      "id": "0cddb692e384dae24d2adb54e57fb097e83c870d",
-      "title": "Slår et slag for mer hjemme­kontor i staten",
-      "link": "https://www.kode24.no/artikkel/slar-et-slag-for-mer-hjemmekontor-i-staten/279521",
-      "source": "Kode24",
-      "summary": "De rødgrønne budsjettkameratene foreslår mer hjemmekontor og digitale møter i offentlige etater. Reiser og klimautslipp skal dokumenteres.",
-      "published": "2026-11-25T14:16:48Z"
-    },
-    {
-      "id": "b1a95c2c8264c1362bac1b78befe5d5784f94765",
+      "id": "e786fe05bf48790de0e183ed34ba3542e8df7352",
       "title": "These are the gifts developers will actually want",
-      "link": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
       "source": "GitHub Blog",
-      "summary": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog.",
+      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog.",
       "published": "2026-11-24T16:00:00Z",
-      "image": "https://github.blog/wp-content/uploads/2026/11/Universe-4-4.jpg?resize=1024%2C576"
+      "image": "https://blog.github.com/wp-content/uploads/2026/11/Universe-4-4.jpg"
     },
     {
-      "id": "3e0e6174df0038fc0abe2cc8435ad1356add86f6",
+      "id": "b34c3fc7bcf60177235fdc8f812e92ef6db8f8bd",
       "title": "The best things in open source are built together",
-      "link": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "link": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
       "source": "GitHub Blog",
       "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog.",
-      "published": "2026-11-19T16:00:00Z"
+      "published": "2026-11-19T16:00:00Z",
+      "image": "https://i.ytimg.com/vi/dcLy_Tq8LO4/hqdefault.jpg"
     },
     {
-      "id": "df058a366be1cb165401343d8a863ab0ef944c3e",
+      "id": "ab961f688eb421502a2a97ba977db3971cb228b2",
       "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "link": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "link": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
       "source": "GitHub Blog",
       "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes....",
       "published": "2026-11-17T18:29:29Z",
-      "image": "https://github.blog/wp-content/uploads/2026/11/01-participating-projects.png?resize=1024%2C576"
+      "image": "https://blog.github.com/wp-content/uploads/2026/11/01-participating-projects.png"
     },
     {
-      "id": "d21a29b79316cba48541dcf1f54db22203826992",
+      "id": "1f29bad36629b95537410fb48545e378ef5dd710",
       "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "link": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "link": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
       "source": "GitHub Blog",
       "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog.",
       "published": "2026-11-17T18:20:40Z",
-      "image": "https://github.blog/wp-content/uploads/2026/11/ahp-protocol-state.png?resize=1024%2C512"
+      "image": "https://blog.github.com/wp-content/uploads/2026/11/ahp-protocol-state.png"
     },
     {
-      "id": "b26bd68dff7ddf822e27975d562df8b3c398e14b",
+      "id": "df80b19f8850569f94ecb3e4db65f5bf60409d19",
       "title": "GitHub availability report: October 2026",
-      "link": "https://github.blog/news-insights/company-news/github-availability-report-october-2026/",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
       "source": "GitHub Blog",
       "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog.",
       "published": "2026-11-13T00:20:16Z",
-      "image": "https://github.blog/wp-content/uploads/2026/11/oct5-actions-jobs-starting-late.png?resize=1024%2C466"
+      "image": "https://blog.github.com/wp-content/uploads/2026/11/oct5-actions-jobs-starting-late.png"
     },
     {
-      "id": "2d4436613d2ac928eb4af643f38de1c08ce6f231",
+      "id": "027040d4b1d5558e9a6e6dcf214a2a35c63daf2a",
       "title": "Build once, run on any agent: A practical guide to agent skills",
-      "link": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
       "source": "GitHub Blog",
       "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog.",
       "published": "2026-11-12T22:54:52Z"
