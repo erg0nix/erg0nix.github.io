@@ -1,6 +1,79 @@
 {
-  "generated_at": "2026-12-02T01:40:52.003013Z",
+  "generated_at": "2026-12-03T06:37:45.308169Z",
   "items": [
+    {
+      "id": "e28d45e088a74e3fe3293048c04be44161ca6eab",
+      "title": "Studenter reagerer: Eksamen er ikke anonym",
+      "link": "https://www.kode24.no/artikkel/studenter-reagerer-eksamen-er-ikke-anonym/279885",
+      "source": "Kode24",
+      "summary": "Sikkerhetsstudentene ved Høyskolen Kristiania oppdaget at sensor kan se hvem som har levert eksamen. Skolen beklager, men overlater fortsatt ansvaret til studentene.",
+      "published": "2026-12-03T04:00:00Z"
+    },
+    {
+      "id": "5725bdac12bda83c40b8ce5d0a5769c3913fa213",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub Blog",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+      "published": "2026-12-02T18:30:34Z",
+      "image": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/image-1.png"
+    },
+    {
+      "id": "e0c46c470b44fa9195fe62450e5826643110b018",
+      "title": "Skal lede utviklingen i Conta, etter 12 år i IT-bransjen",
+      "link": "https://www.kode24.no/artikkel/skal-lede-utviklingen-i-conta-etter-12-ar-i-it-bransjen/280135",
+      "source": "Kode24",
+      "summary": "Conta styrker teknologiledelsen med Kristin Wahl Hareide i helt ny rolle.",
+      "published": "2026-12-02T14:24:48Z"
+    },
+    {
+      "id": "fc4815661cd642deae3915d2c4ca82c8ba88663d",
+      "title": "Kutter hundrevis, tjener millioner",
+      "link": "https://www.kode24.no/artikkel/kutter-hundrevis-tjener-millioner/280079",
+      "source": "Kode24",
+      "summary": "kode24 har sjekka lønna til toppsjefene i 12 selskaper som har annonsert nedbemanning i 2026.",
+      "published": "2026-12-02T12:28:15Z"
+    },
+    {
+      "id": "21f7bd155b9536694167d66a1b9931c2088489fe",
+      "title": "Fredrikstad-mann bøtlagt for over tusen DDOS-angrep",
+      "link": "https://www.kode24.no/artikkel/fredrikstad-mann-botlagt-for-over-tusen-ddos-angrep/280100",
+      "source": "Kode24",
+      "summary": "Men boten er ikke større enn 20.000 kroner.",
+      "published": "2026-12-02T11:51:08Z"
+    },
+    {
+      "id": "4fb5b6e5b4abb20c2a99e32875f5916f9679ec25",
+      "title": "Skattelistene 2025: Sjekk hva sjefen din tjener",
+      "link": "https://www.kode24.no/artikkel/skattelistene-2025-sjekk-hva-sjefen-din-tjener/280003",
+      "source": "Kode24",
+      "summary": "kode24 sjekket hva Norges 42 tek-toppsjefer fikk i inntekt i fjor. Den som tjente mest, blåser de andre av banen med sine 222 millioner kroner.",
+      "published": "2026-12-02T09:25:38Z"
+    },
+    {
+      "id": "6e132896304b7237ee11976a553ece5db503c4a0",
+      "title": "«Slopaganda» er årets ord",
+      "link": "https://www.kode24.no/artikkel/slopaganda-er-arets-ord/280048",
+      "source": "Kode24",
+      "summary": "Oxford-ordbokas nyord for 2026 kombinerer ordene «slop» og «propaganda».",
+      "published": "2026-12-02T08:21:16Z"
+    },
+    {
+      "id": "32088548fa725bb4845e0bd36cd8173784766013",
+      "title": "– Vi er på vei mot en strømkrise",
+      "link": "https://www.kode24.no/artikkel/vi-er-pa-vei-mot-en-stromkrise/280056",
+      "source": "Kode24",
+      "summary": "Den voldsomme veksten av datasentre i Norge vil utløse kraftunderskudd, hevder ny rapport.",
+      "published": "2026-12-02T07:45:39Z"
+    },
+    {
+      "id": "6624df3a822dcd4e85f027409f72efcbfc3d351a",
+      "title": "Advarer mot forståelses-gjeld",
+      "link": "https://www.kode24.no/artikkel/advarer-mot-forstaelses-gjeld/280011",
+      "source": "Kode24",
+      "summary": "– Før jeg merger en endring, spør jeg meg selv: Kunne jeg forklart dette for en tech-lead? skriver Christian Lewin om nedsiden ved KI, og hvordan du omgår den.",
+      "published": "2026-12-02T04:00:00Z"
+    },
     {
       "id": "23779e2ed9ec069016765b657b45c866750f7149",
       "title": "Her er årets jule­kalendere for norske utviklere 2026",
@@ -116,70 +189,6 @@
       "published": "2026-11-30T04:00:00Z"
     },
     {
-      "id": "aa2a0e59f8ac23e965aa08f42cdca731eb96b61e",
-      "title": "NSM skal ansette 50 personer: – Betydelig løft",
-      "link": "https://www.kode24.no/artikkel/nsm-skal-ansette-50-personer-betydelig-loft/279778",
-      "source": "Kode24",
-      "summary": "Nasjonal sikkerhetsmyndighet skal styrke seg på operativ cybersikkerhet. Det kan skape trøbbel for resten av bransjen, melder TechWatch.",
-      "published": "2026-11-27T12:04:42Z"
-    },
-    {
-      "id": "60c53325d04750b4eba410d2090a3a44b609402c",
-      "title": "Ansatte i åpent kontorlandskap mer utsatt for mobbing",
-      "link": "https://www.kode24.no/artikkel/ansatte-i-apent-kontorlandskap-mer-utsatt-for-mobbing/279740",
-      "source": "Kode24",
-      "summary": "Mange utviklere mistrives i åpent landskap, og ny forskning viser at de også har større risiko for å bli utsatt for mobbing.",
-      "published": "2026-11-27T11:45:15Z"
-    },
-    {
-      "id": "dbbdd8d840e5ed2857046c2652334d80a1138a50",
-      "title": "Roberth Strand til Capgemini: – Får en viktig rolle",
-      "link": "https://www.kode24.no/artikkel/roberth-strand-til-capgemini-far-en-viktig-rolle/279733",
-      "source": "Kode24",
-      "summary": "– Jeg gleder meg veldig til å få ham med på laget, sier skyekspertens nye sjef.",
-      "published": "2026-11-27T11:35:23Z"
-    },
-    {
-      "id": "97b419e1075397d7d1c37c4bac72fd38fb016861",
-      "title": "Vipps ned­bemanner på grunn av KI",
-      "link": "https://www.kode24.no/artikkel/vipps-nedbemanner-pa-grunn-av-ki/279724",
-      "source": "Kode24",
-      "summary": "20 personer mister jobben i Vipps, men noen får tilbud om nye arbeidsoppgaver.",
-      "published": "2026-11-27T09:00:08Z"
-    },
-    {
-      "id": "dcc60ef57d0bcf347aa44153e2adf094c054e9e3",
-      "title": "Datasenter-drama: Tre statsråder forlot møte etter tvil om habilitet",
-      "link": "https://www.kode24.no/artikkel/datasenter-drama-tre-statsrader-forlot-mote-etter-tvil-om-habilitet/279710",
-      "source": "Kode24",
-      "summary": "Ekteskap og tidligere kolleger skaper trøbbel for statsråder som skal jobbe med datasenter-politikken.",
-      "published": "2026-11-27T08:36:11Z"
-    },
-    {
-      "id": "679391821e45921ec96371bed587a39cf13f52cd",
-      "title": "Den vanskelege suvereniteten",
-      "link": "https://www.kode24.no/artikkel/den-vanskelege-suvereniteten/279595",
-      "source": "Kode24",
-      "summary": "– Regjeringa vil ha byte plattform-strategiar, men svarar ikke tydeleg på om årsaka er at Microsoft og AWS ikkje er til å stole på lenger, skriv Silje i nyheitsbrevet denne veka.",
-      "published": "2026-11-27T04:00:00Z"
-    },
-    {
-      "id": "df966436fdd94742eda4b3fec37e8d3a8ec0ca01",
-      "title": "Nordea kutter ut hjemmekontor",
-      "link": "https://www.kode24.no/artikkel/nordea-kutter-ut-hjemmekontor/279629",
-      "source": "Kode24",
-      "summary": "I høst har banken tenkt. Nå fjerner Nordea hele hybridordningen.",
-      "published": "2026-11-26T14:30:00Z"
-    },
-    {
-      "id": "5963f9b400bcaaa01573c915d403242a8e99d383",
-      "title": "Datainnbrudd hos 1Password – brukes av millioner",
-      "link": "https://www.kode24.no/artikkel/datainnbrudd-hos-1password-brukes-av-millioner/279633",
-      "source": "Kode24",
-      "summary": "1Password opplyser at en hacker har tatt seg inn i selskapets interne systemer. Kundeopplysninger er på avveie, men passordene som er lagret hos kunder er trygge.",
-      "published": "2026-11-26T12:29:44Z"
-    },
-    {
       "id": "7fe89bdcdca06801a33ab8243ae853ee7117b9d5",
       "title": "Art of play in the age of AI",
       "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
@@ -240,14 +249,6 @@
       "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog.",
       "published": "2026-11-13T00:20:16Z",
       "image": "https://blog.github.com/wp-content/uploads/2026/11/oct5-actions-jobs-starting-late.png"
-    },
-    {
-      "id": "027040d4b1d5558e9a6e6dcf214a2a35c63daf2a",
-      "title": "Build once, run on any agent: A practical guide to agent skills",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-      "source": "GitHub Blog",
-      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog.",
-      "published": "2026-11-12T22:54:52Z"
     },
     {
       "id": "ce9049d4911a18c8a213ae55b3901a5b1be3ecc6",
