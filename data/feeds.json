@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-03T06:37:45.308169Z",
+  "generated_at": "2026-12-04T14:30:47.015705Z",
   "items": [
+    {
+      "id": "63adef9808fd5e2a156aed83043b0d55c4103dc8",
+      "title": "Derfor bruker UiO kinesiske DeepSeek: – Sparer penger",
+      "link": "https://www.kode24.no/artikkel/derfor-bruker-uio-kinesiske-deepseek-sparer-penger/279181",
+      "source": "Kode24",
+      "summary": "Uten internett er det trygt å bruke DeepSeek lokalt, mener IT-sikkerhetssjef Espen Grøndahl. – Det som kan utgjøre en risiko er om det finnes «bias» i modellen.",
+      "published": "2026-12-04T13:30:00Z"
+    },
+    {
+      "id": "db22a1bee20c4e184d10d538377f2162aefe7715",
+      "title": "Kina advarer mot «teknologisk jernteppe»",
+      "link": "https://www.kode24.no/artikkel/kina-advarer-mot-teknologisk-jernteppe/280363",
+      "source": "Kode24",
+      "summary": "Kina advarer mot det de kaller for et «teknologisk jernteppe» i KI-kappløpet. De viser til planene om å skjerpe eksportrestriksjonene for databrikker.",
+      "published": "2026-12-04T13:13:18Z"
+    },
+    {
+      "id": "f1cf4aa9a1771623a9c02e9b5e780f80cb1938e8",
+      "title": "Sonar-toppen går mot strømmen: Tror ikke KI tar utviklerjobbene",
+      "link": "https://www.kode24.no/artikkel/sonar-toppen-gar-mot-strommen-tror-ikke-ki-tar-utviklerjobbene/280305",
+      "source": "Kode24",
+      "summary": "KI skriver stadig mer kode, men det betyr ikke at utviklere blir overflødige, mener Tariq Shaukat, sjef i programvareselskapet Sonar.",
+      "published": "2026-12-04T11:30:00Z"
+    },
+    {
+      "id": "cb9152c542f08cf773c4f6c119b576c73f01b003",
+      "title": "Snur etter kritikk: Beholder ingeniør­utdanning",
+      "link": "https://www.kode24.no/artikkel/snur-etter-kritikk-beholder-ingeniorutdanning/280228",
+      "source": "Kode24",
+      "summary": "Arbeiderpartiets stortingsgruppe vil beholde rammeplanen for ingeniørutdanningene etter kraftige protester fra fagforeninger og universitetssektoren.",
+      "published": "2026-12-04T10:00:00Z"
+    },
+    {
+      "id": "c44ba4ab89b78d458c858404706fbf8f7020488f",
+      "title": "NSM advarer om KI-utvikling: – Må starte umiddelbart",
+      "link": "https://www.kode24.no/artikkel/nsm-advarer-om-ki-utvikling-ma-starte-umiddelbart/280281",
+      "source": "Kode24",
+      "summary": "Nasjonal sikkerhetsmyndighet (NSM) er bekymret over den raske utviklingen av kunstig intelligens og anbefaler fire steg for en snarlig overgang til kvantesikker kryptografi.",
+      "published": "2026-12-04T07:55:00Z"
+    },
+    {
+      "id": "074306d2bcdf5f2d6edaa362402f3291c10d7171",
+      "title": "– Norske utviklere blir rødere og rødere",
+      "link": "https://www.kode24.no/artikkel/norske-utviklere-blir-rodere-og-rodere/280244",
+      "source": "Kode24",
+      "summary": "Stadig flere norske utviklere organiserer seg, og Ole Petter tror han vet hvorfor.",
+      "published": "2026-12-04T04:00:00Z"
+    },
+    {
+      "id": "3679b486cfc5ef42d776984ccb87fde7fd9d5292",
+      "title": "KI knekker krypto­grafi: Ber utviklere ta grep",
+      "link": "https://www.kode24.no/artikkel/ki-knekker-kryptografi-ber-utviklere-ta-grep/280234",
+      "source": "Kode24",
+      "summary": "– Sist bransjen måtte bytte en algoritme, gikk det tolv år fra første angrep til nettleserne stengte døra, skriver Dima Vasilenko. – Den tida har vi ikke nå.",
+      "published": "2026-12-03T13:02:47Z"
+    },
+    {
+      "id": "644d369e02ec90c8be7c0a07c506709085e7ec3d",
+      "title": "216 innspill til ny KI-strategi: – Må innføres sammen med de ansatte",
+      "link": "https://www.kode24.no/artikkel/216-innspill-til-ny-ki-strategi-ma-innfores-sammen-med-de-ansatte/279973",
+      "source": "Kode24",
+      "summary": "Suverenitet, ansvarlig bruk og teknologisk kappløp. Innspillene til ny KI-strategi for Norge er mange. – KI kan utføre oppgaver for mennesker, men ikke leve deres liv, sier filosof.",
+      "published": "2026-12-03T10:33:11Z"
+    },
+    {
+      "id": "28bf56813d99b0cdccad5a11adf10608d6752241",
+      "title": "Stanser utdanning for utviklere – mener jobbutsiktene er dårlige",
+      "link": "https://www.kode24.no/artikkel/stanser-utdanning-for-utviklere-mener-jobbutsiktene-er-darlige/280212",
+      "source": "Kode24",
+      "summary": "Det globale selskapet Zoho setter utdanningsprogrammet sitt for utviklere på vent, da de ikke har troa på at studentene vil få jobb etter endt utdanning.",
+      "published": "2026-12-03T10:06:43Z"
+    },
+    {
+      "id": "64a437f8334d338b220a2c4777c8cbba9316874a",
+      "title": "Varsler storkontroll av datasentre etter flere alvorlige funn",
+      "link": "https://www.kode24.no/artikkel/varsler-storkontroll-av-datasentre-etter-flere-alvorlige-funn/280192",
+      "source": "Kode24",
+      "summary": "Arbeidstilsynet har avdekket mange og alvorlige brudd i datasenterbransjen. Nå har arbeidsministeren gitt en klar instruks om å prioritere tilsyn og kontroll av datasentre i 2027.",
+      "published": "2026-12-03T07:55:23Z"
+    },
+    {
+      "id": "911ffbbcde7afb44693a3c1957c4af3139580266",
+      "title": "Apper for naken­bilder forbys i EU",
+      "link": "https://www.kode24.no/artikkel/apper-for-nakenbilder-forbys-i-eu/280179",
+      "source": "Kode24",
+      "summary": "Onsdag trådte EU-forbudet mot apper og verktøy som lager nakenbilder med kunstig intelligens, i kraft.",
+      "published": "2026-12-03T07:14:10Z"
+    },
     {
       "id": "e28d45e088a74e3fe3293048c04be44161ca6eab",
       "title": "Studenter reagerer: Eksamen er ikke anonym",
@@ -47,7 +135,7 @@
       "title": "Skattelistene 2025: Sjekk hva sjefen din tjener",
       "link": "https://www.kode24.no/artikkel/skattelistene-2025-sjekk-hva-sjefen-din-tjener/280003",
       "source": "Kode24",
-      "summary": "kode24 sjekket hva Norges 42 tek-toppsjefer fikk i inntekt i fjor. Den som tjente mest, blåser de andre av banen med sine 222 millioner kroner.",
+      "summary": "kode24 sjekket hva Norges 42 tek-toppsjefer fikk i inntekt i fjor. Den som hadde størst inntekt, blåser de andre av banen med sine 222 millioner kroner.",
       "published": "2026-12-02T09:25:38Z"
     },
     {
@@ -83,46 +171,6 @@
       "published": "2026-12-01T12:30:33Z"
     },
     {
-      "id": "014be3d4412803e269cff9f5f8fc879dfb5c6dac",
-      "title": "Krypto tok 45 prosent av strømmen i norske datasentre",
-      "link": "https://www.kode24.no/artikkel/krypto-tok-45-prosent-av-strommen-i-norske-datasentre/279992",
-      "source": "Kode24",
-      "summary": "Derfor vil også politikerne begrense strømforbruket.",
-      "published": "2026-12-01T10:40:42Z"
-    },
-    {
-      "id": "5f4d97808840d019e6d170eaa0ae97052f936636",
-      "title": "Cursor endrer navn til Grok Build",
-      "link": "https://www.kode24.no/artikkel/cursor-endrer-navn-til-grok-build/279915",
-      "source": "Kode24",
-      "summary": "Grok og Grok Build blir nå søsterprodukter i samme familie. Selskapet vil likevel understreke at produktene ikke er det samme.",
-      "published": "2026-12-01T10:27:59Z"
-    },
-    {
-      "id": "fe3c295c149da738ffdab5fa79cda08586b969a6",
-      "title": "Kino-sider hacket, advarer mot svindel­",
-      "link": "https://www.kode24.no/artikkel/kino-sider-hacket-advarer-mot-svindel/279925",
-      "source": "Kode24",
-      "summary": "Angripere hacka Filmgrail og fikk tilgang til informasjon om tusenvis av norske kinogåere. Datatilsynet minner om å ha rutiner på plass for å sikre personvernet.",
-      "published": "2026-12-01T09:51:40Z"
-    },
-    {
-      "id": "c7cd4da5550a5925b6dc63d5a2bc4f3fbeb178ad",
-      "title": "NorgesGruppen skriver om appene sine til native",
-      "link": "https://www.kode24.no/artikkel/norgesgruppen-skriver-om-appene-sine-til-native/279927",
-      "source": "Kode24",
-      "summary": "Det som før var en luksus mange valgte bort, skal nå være mer gjennomførbart, med KI.",
-      "published": "2026-12-01T08:13:49Z"
-    },
-    {
-      "id": "0d9826e6d01a84efe9f3287bcd505fa8b024b363",
-      "title": "kode24s julekalender 2026: Har bytta ut alle ansatte med KI",
-      "link": "https://www.kode24.no/artikkel/kode24s-julekalender-2026-har-bytta-ut-alle-ansatte-med-ki/279897",
-      "source": "Kode24",
-      "summary": "Grenlands-selskapet har sparka alle konsulentene og erstatta dem med agenter. Men de setter seg stadig fast, og direktøren på juleferie trenger din hjelp.",
-      "published": "2026-12-01T04:00:00Z"
-    },
-    {
       "id": "5ae7a4f918b7eaf1d82ab67ba68404fc4ae5a2e0",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
@@ -139,54 +187,6 @@
       "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on...",
       "published": "2026-11-30T16:00:00Z",
       "image": "https://blog.github.com/wp-content/uploads/2026/11/pvr-adoption-over-time.png"
-    },
-    {
-      "id": "3febadef94d382b9e0826da642f12bfa9ec0eaa3",
-      "title": "– Foreløpig er det juniorene som betaler for KI",
-      "link": "https://www.kode24.no/artikkel/forelopig-er-det-juniorene-som-betaler-for-ki/279275",
-      "source": "Kode24",
-      "summary": "Juniorer sliter med å få jobb, og seniorer er redde for jobben sin. Men virksomheter kan ta andre valg enn å kutte i ansatte, mener Henrik Holum i Bspoke.",
-      "published": "2026-11-30T13:05:04Z"
-    },
-    {
-      "id": "d499c006602e697a820c151b37d88d08952b1d61",
-      "title": "SAP vurderer å kutte 10.000 ansatte",
-      "link": "https://www.kode24.no/artikkel/sap-vurderer-a-kutte-10000-ansatte/279857",
-      "source": "Kode24",
-      "summary": "Programvareselskapet SAP forbereder bemanningskutt i forbindelse med KI.",
-      "published": "2026-11-30T10:48:58Z"
-    },
-    {
-      "id": "cb0e1722f1fcf9a10d66fc02463221e86df91f1f",
-      "title": "Porter GTA 6 til PC med KI og lekka filer",
-      "link": "https://www.kode24.no/artikkel/porter-gta-6-til-pc-med-ki-og-lekka-filer/279845",
-      "source": "Kode24",
-      "summary": "– Hvis et så stort spill som GTA VI kan bli gjenskapt, hva betyr det for alle andre?",
-      "published": "2026-11-30T09:10:50Z"
-    },
-    {
-      "id": "ff287dde2aec2863266a534b3d7892125bdc1264",
-      "title": "Dyrere å bruke KI på nynorsk enn bokmål",
-      "link": "https://www.kode24.no/artikkel/dyrere-a-bruke-ki-pa-nynorsk-enn-bokmal/279604",
-      "source": "Kode24",
-      "summary": "En tekst skrevet på nynorsk kan koste over 6 prosent flere tokens enn samme tekst på bokmål, viser flere målinger. Grunnen er tokenizerne.",
-      "published": "2026-11-30T09:07:25Z"
-    },
-    {
-      "id": "06affd0271238e9bf1d89ca2a29e2e5d176f3c81",
-      "title": "Bare 4 prosent vil snakke med chatbot på kundeservice",
-      "link": "https://www.kode24.no/artikkel/bare-4-prosent-vil-snakke-med-chatbot-pa-kundeservice/279833",
-      "source": "Kode24",
-      "summary": "Nå foreslår Forbrukerrådet en lovfestet rett til å møte mennesker på kundeservice.",
-      "published": "2026-11-30T07:32:08Z"
-    },
-    {
-      "id": "a7efff3e1b099316c08228e537ff631d91989e0f",
-      "title": "– Bruk KI for å beskytte dere mot angripere som bruker KI!",
-      "link": "https://www.kode24.no/artikkel/bruk-ki-for-a-beskytte-dere-mot-angripere-som-bruker-ki/279606",
-      "source": "Kode24",
-      "summary": "– Skal vi som utvikler og drifter systemene holde tritt, må vi bruke KI like aktivt som angriperne gjør, skriver Ida Ryland.",
-      "published": "2026-11-30T04:00:00Z"
     },
     {
       "id": "7fe89bdcdca06801a33ab8243ae853ee7117b9d5",
