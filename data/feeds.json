@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-06T15:25:07.183245Z",
+  "generated_at": "2026-12-07T18:48:53.950130Z",
   "items": [
+    {
+      "id": "18d70e12a014ceb493ecb893a79720b18fb357d4",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub Blog",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The...",
+      "published": "2026-12-07T16:54:29Z",
+      "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png"
+    },
+    {
+      "id": "4edfd9c407cd0f97ed05aaeb9e0bf883e90b1f65",
+      "title": "Vibbekodings-tjenesten Anything legger ned",
+      "link": "https://www.kode24.no/artikkel/vibbekodings-tjenesten-anything-legger-ned/280442",
+      "source": "Kode24",
+      "summary": "Legger ned bare ett år etter at selskapet ble verdsatt til 100 millioner dollar.",
+      "published": "2026-12-07T12:48:12Z"
+    },
+    {
+      "id": "7b8ebdd7fc28eae7b2517d7ea7b5639e9e285bd0",
+      "title": "– Jeg tror ikke bransjen kan fortsette som før",
+      "link": "https://www.kode24.no/artikkel/jeg-tror-ikke-bransjen-kan-fortsette-som-for/279333",
+      "source": "Kode24",
+      "summary": "Henrik Holum i Bspoke tror utviklere generelt og konsulenter spesielt må endre seg i møte med KI. – Disse endringene gjør vondt, skriver han.",
+      "published": "2026-12-07T10:00:00Z"
+    },
+    {
+      "id": "35c69ea76faceaf4572d08bd459b56ea75d0838e",
+      "title": "Storbritannia vil forby betaling ved løsepenge-virus",
+      "link": "https://www.kode24.no/artikkel/storbritannia-vil-forby-betaling-ved-losepenge-virus/280409",
+      "source": "Kode24",
+      "summary": "Den britiske regjeringen vil forby skoler, kommuner og sykehus å betale løsepenger ved virusangrep. Sikkerhetsekspert Lars Eirik Berg er spent på effekten.",
+      "published": "2026-12-07T09:11:43Z"
+    },
+    {
+      "id": "c11b7d44a155cf0b7abb2d8d914490e18ae1f23a",
+      "title": "NSA vurderer å regulere KI-knekking av kryptering",
+      "link": "https://www.kode24.no/artikkel/nsa-vurderer-a-regulere-ki-knekking-av-kryptering/280413",
+      "source": "Kode24",
+      "summary": "Kan kreve at de får vite om funn før noen andre.",
+      "published": "2026-12-07T08:19:49Z"
+    },
+    {
+      "id": "3e0e4b6ac1fe2372463850b106747c7fc1ba92a6",
+      "title": "Fixit angrepet: – Koordinert og automatisert",
+      "link": "https://www.kode24.no/artikkel/fixit-angrepet-koordinert-og-automatisert/280397",
+      "source": "Kode24",
+      "summary": "Appen som brukes av svært mange norske frisører har stengt ned etter angrepet.",
+      "published": "2026-12-07T07:36:17Z"
+    },
+    {
+      "id": "1e526436be9561a74442380ae5dcf7c9d7983e2b",
+      "title": "Fra KI-skeptikere til brukere: – Ganske tåpelig å ikke bruke det",
+      "link": "https://www.kode24.no/artikkel/fra-ki-skeptikere-til-brukere-ganske-tapelig-a-ikke-bruke-det/279331",
+      "source": "Kode24",
+      "summary": "I februar fryktet norske Highsoft for å sage over sin egen grein med KI-produkter. Nå er det KI de satser på, i både produkter og arbeidet.",
+      "published": "2026-12-07T04:00:00Z"
+    },
     {
       "id": "63adef9808fd5e2a156aed83043b0d55c4103dc8",
       "title": "Derfor bruker UiO kinesiske DeepSeek: – Sparer penger",
@@ -123,54 +180,6 @@
       "published": "2026-12-02T12:28:15Z"
     },
     {
-      "id": "21f7bd155b9536694167d66a1b9931c2088489fe",
-      "title": "Fredrikstad-mann bøtlagt for over tusen DDOS-angrep",
-      "link": "https://www.kode24.no/artikkel/fredrikstad-mann-botlagt-for-over-tusen-ddos-angrep/280100",
-      "source": "Kode24",
-      "summary": "Men boten er ikke større enn 20.000 kroner.",
-      "published": "2026-12-02T11:51:08Z"
-    },
-    {
-      "id": "4fb5b6e5b4abb20c2a99e32875f5916f9679ec25",
-      "title": "Skattelistene 2025: Sjekk hva sjefen din tjener",
-      "link": "https://www.kode24.no/artikkel/skattelistene-2025-sjekk-hva-sjefen-din-tjener/280003",
-      "source": "Kode24",
-      "summary": "kode24 sjekket hva Norges 42 tek-toppsjefer fikk i inntekt i fjor. Den som hadde størst inntekt, blåser de andre av banen med sine 222 millioner kroner.",
-      "published": "2026-12-02T09:25:38Z"
-    },
-    {
-      "id": "6e132896304b7237ee11976a553ece5db503c4a0",
-      "title": "«Slopaganda» er årets ord",
-      "link": "https://www.kode24.no/artikkel/slopaganda-er-arets-ord/280048",
-      "source": "Kode24",
-      "summary": "Oxford-ordbokas nyord for 2026 kombinerer ordene «slop» og «propaganda».",
-      "published": "2026-12-02T08:21:16Z"
-    },
-    {
-      "id": "32088548fa725bb4845e0bd36cd8173784766013",
-      "title": "– Vi er på vei mot en strømkrise",
-      "link": "https://www.kode24.no/artikkel/vi-er-pa-vei-mot-en-stromkrise/280056",
-      "source": "Kode24",
-      "summary": "Den voldsomme veksten av datasentre i Norge vil utløse kraftunderskudd, hevder ny rapport.",
-      "published": "2026-12-02T07:45:39Z"
-    },
-    {
-      "id": "6624df3a822dcd4e85f027409f72efcbfc3d351a",
-      "title": "Advarer mot forståelses-gjeld",
-      "link": "https://www.kode24.no/artikkel/advarer-mot-forstaelses-gjeld/280011",
-      "source": "Kode24",
-      "summary": "– Før jeg merger en endring, spør jeg meg selv: Kunne jeg forklart dette for en tech-lead? skriver Christian Lewin om nedsiden ved KI, og hvordan du omgår den.",
-      "published": "2026-12-02T04:00:00Z"
-    },
-    {
-      "id": "23779e2ed9ec069016765b657b45c866750f7149",
-      "title": "Her er årets jule­kalendere for norske utviklere 2026",
-      "link": "https://www.kode24.no/artikkel/her-er-arets-julekalendere-for-norske-utviklere-2026/279881",
-      "source": "Kode24",
-      "summary": "PST er med igjen for første gang siden 2023, og annonserer hos Finn etter alvebetjenter. Kunstig intelligens er en gjenganger i flere av årets kalendere.",
-      "published": "2026-12-01T12:30:33Z"
-    },
-    {
       "id": "5ae7a4f918b7eaf1d82ab67ba68404fc4ae5a2e0",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
@@ -240,15 +249,6 @@
       "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog.",
       "published": "2026-11-17T18:20:40Z",
       "image": "https://blog.github.com/wp-content/uploads/2026/11/ahp-protocol-state.png"
-    },
-    {
-      "id": "df80b19f8850569f94ecb3e4db65f5bf60409d19",
-      "title": "GitHub availability report: October 2026",
-      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
-      "source": "GitHub Blog",
-      "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog.",
-      "published": "2026-11-13T00:20:16Z",
-      "image": "https://blog.github.com/wp-content/uploads/2026/11/oct5-actions-jobs-starting-late.png"
     },
     {
       "id": "ce9049d4911a18c8a213ae55b3901a5b1be3ecc6",
