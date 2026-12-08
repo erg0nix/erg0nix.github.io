@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-12-07T18:48:53.950130Z",
+  "generated_at": "2026-12-08T17:53:18.529766Z",
   "items": [
+    {
+      "id": "a29d4b2775151b8cdfda79d3e6c2e5ba86b2779a",
+      "title": "Nær 80 prosent sier KI har økt stresset på jobb",
+      "link": "https://www.kode24.no/artikkel/naer-80-prosent-sier-ki-har-okt-stresset-pa-jobb/280539",
+      "source": "Kode24",
+      "summary": "Amerikanske utviklere forteller om høyere tempo, kortere frister og økt stress – akkurat som i Norge.",
+      "published": "2026-12-08T12:58:39Z"
+    },
+    {
+      "id": "78308f5b2c8a77a69ae2151047c2e53fe8637031",
+      "title": "Forsker advarer mot KI-demoner",
+      "link": "https://www.kode24.no/artikkel/forsker-advarer-mot-ki-demoner/280521",
+      "source": "Kode24",
+      "summary": "Selv om KI følger alle sikkerhetsregler, kan den fortsatt gjøre onde gjerninger, ifølge Sintef-forsker.",
+      "published": "2026-12-08T10:41:36Z"
+    },
+    {
+      "id": "952f6bdb6220b1f3e76d36efb5f1ea5711908f66",
+      "title": "Anthropic vil ikke pause KI-utvikling før Kina gjør det samme",
+      "link": "https://www.kode24.no/artikkel/anthropic-vil-ikke-pause-ki-utvikling-for-kina-gjor-det-samme/280506",
+      "source": "Kode24",
+      "summary": "Men pause bør vi, mener Dario Amodei.",
+      "published": "2026-12-08T07:40:58Z"
+    },
+    {
+      "id": "17be60ef99e939cf6e22a9ec518e7135333db93b",
+      "title": "Storavis saksøker Grok-skaperen",
+      "link": "https://www.kode24.no/artikkel/storavis-saksoker-grok-skaperen/280496",
+      "source": "Kode24",
+      "summary": "The New York Times krever betalt av SpaceXSI for treningsdata.",
+      "published": "2026-12-08T07:36:01Z"
+    },
+    {
+      "id": "ce72d21a6c5ee69fb756c0705af0850ccddace64",
+      "title": "Nav innfører token-grense",
+      "link": "https://www.kode24.no/artikkel/nav-innforer-token-grense/280359",
+      "source": "Kode24",
+      "summary": "Tidligere kunne Nav-utviklere boltre seg med 800 dollar til tokens i måneden. Nå er standardgrensa satt til 150 dollar. Vil de ha mer, må de forklare hvorfor.",
+      "published": "2026-12-08T04:00:00Z"
+    },
     {
       "id": "18d70e12a014ceb493ecb893a79720b18fb357d4",
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -131,30 +171,6 @@
       "published": "2026-12-03T10:06:43Z"
     },
     {
-      "id": "64a437f8334d338b220a2c4777c8cbba9316874a",
-      "title": "Varsler storkontroll av datasentre etter flere alvorlige funn",
-      "link": "https://www.kode24.no/artikkel/varsler-storkontroll-av-datasentre-etter-flere-alvorlige-funn/280192",
-      "source": "Kode24",
-      "summary": "Arbeidstilsynet har avdekket mange og alvorlige brudd i datasenterbransjen. Nå har arbeidsministeren gitt en klar instruks om å prioritere tilsyn og kontroll av datasentre i 2027.",
-      "published": "2026-12-03T07:55:23Z"
-    },
-    {
-      "id": "911ffbbcde7afb44693a3c1957c4af3139580266",
-      "title": "Apper for naken­bilder forbys i EU",
-      "link": "https://www.kode24.no/artikkel/apper-for-nakenbilder-forbys-i-eu/280179",
-      "source": "Kode24",
-      "summary": "Onsdag trådte EU-forbudet mot apper og verktøy som lager nakenbilder med kunstig intelligens, i kraft.",
-      "published": "2026-12-03T07:14:10Z"
-    },
-    {
-      "id": "e28d45e088a74e3fe3293048c04be44161ca6eab",
-      "title": "Studenter reagerer: Eksamen er ikke anonym",
-      "link": "https://www.kode24.no/artikkel/studenter-reagerer-eksamen-er-ikke-anonym/279885",
-      "source": "Kode24",
-      "summary": "Sikkerhetsstudentene ved Høyskolen Kristiania oppdaget at sensor kan se hvem som har levert eksamen. Skolen beklager, men overlater fortsatt ansvaret til studentene.",
-      "published": "2026-12-03T04:00:00Z"
-    },
-    {
       "id": "5725bdac12bda83c40b8ce5d0a5769c3913fa213",
       "title": "How do you build securely when AI is writing more of the code?",
       "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
@@ -162,22 +178,6 @@
       "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
       "published": "2026-12-02T18:30:34Z",
       "image": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/image-1.png"
-    },
-    {
-      "id": "e0c46c470b44fa9195fe62450e5826643110b018",
-      "title": "Skal lede utviklingen i Conta, etter 12 år i IT-bransjen",
-      "link": "https://www.kode24.no/artikkel/skal-lede-utviklingen-i-conta-etter-12-ar-i-it-bransjen/280135",
-      "source": "Kode24",
-      "summary": "Conta styrker teknologiledelsen med Kristin Wahl Hareide i helt ny rolle.",
-      "published": "2026-12-02T14:24:48Z"
-    },
-    {
-      "id": "fc4815661cd642deae3915d2c4ca82c8ba88663d",
-      "title": "Kutter hundrevis, tjener millioner",
-      "link": "https://www.kode24.no/artikkel/kutter-hundrevis-tjener-millioner/280079",
-      "source": "Kode24",
-      "summary": "kode24 har sjekka lønna til toppsjefene i 12 selskaper som har annonsert nedbemanning i 2026.",
-      "published": "2026-12-02T12:28:15Z"
     },
     {
       "id": "5ae7a4f918b7eaf1d82ab67ba68404fc4ae5a2e0",
