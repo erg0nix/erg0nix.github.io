@@ -1,6 +1,80 @@
 {
-  "generated_at": "2026-12-08T17:53:18.529766Z",
+  "generated_at": "2026-12-09T20:15:14.443409Z",
   "items": [
+    {
+      "id": "87511388ce71f874655f6ca643ab55899bcf4992",
+      "title": "Creative coding from algoraves to quantum computing",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub Blog",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
+      "published": "2026-12-09T18:29:37Z",
+      "image": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg"
+    },
+    {
+      "id": "6a09c118139a0b95526bc487309d2094af0fd1c4",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "source": "GitHub Blog",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub...",
+      "published": "2026-12-09T17:01:50Z"
+    },
+    {
+      "id": "79db643f00b7a47b02dbfb74a55ce34c19c5fbee",
+      "title": "– KI-agenten er min nærmeste kollega",
+      "link": "https://www.kode24.no/artikkel/ki-agenten-er-min-naermeste-kollega/279693",
+      "source": "Kode24",
+      "summary": "Som eneste utvikler i avdelingen, sparrer Olav Jakob Fønstelien mye med KI. – Det kan fort bli ensomt.",
+      "published": "2026-12-09T14:24:06Z"
+    },
+    {
+      "id": "7c1fea25752ae431f45a70dfdc59249df0ee4c73",
+      "title": "Danske Theta vekker oppsikt, og norske Lisa er med på å lage det",
+      "link": "https://www.kode24.no/artikkel/danske-theta-vekker-oppsikt-og-norske-lisa-er-med-pa-a-lage-det/280622",
+      "source": "Kode24",
+      "summary": "Med millioner i finansiering og over 100.000 brukere på få dager, ser Meta-alternativet Theta ut til å bli en suksess. – Jeg ble lei av å peke finger, uten at det skjer noe, forteller medutvikler Lisa Reutter Larsen.",
+      "published": "2026-12-09T10:42:47Z"
+    },
+    {
+      "id": "24c1b7a1d1873ea6c78696cf3f7891519d2b72fa",
+      "title": "Canva møter KI-konkurransen med egen KI: Cora",
+      "link": "https://www.kode24.no/artikkel/canva-moter-ki-konkurransen-med-egen-ki-cora/280618",
+      "source": "Kode24",
+      "summary": "Etter svakere vekst, nedbemanninger og økende konkurranse fra KI-verktøy satser Canva på assistenten Cora.",
+      "published": "2026-12-09T09:53:39Z"
+    },
+    {
+      "id": "5e8e568e6c6a05416049a2cce10b3ade8b348fea",
+      "title": "Forbyr Claude-brukere å knekke kryptering",
+      "link": "https://www.kode24.no/artikkel/forbyr-claude-brukere-a-knekke-kryptering/280594",
+      "source": "Kode24",
+      "summary": "Tiltakene kommer etter at flere av de store KI-selskapene har advart om at KI-tjenestene er i ferd med å knekke algoritmene.",
+      "published": "2026-12-09T07:44:12Z"
+    },
+    {
+      "id": "a7bf6d19a886b1682d33a060f3ae75eae0c0cc3e",
+      "title": "Microsoft vil forby selv­utviklende KI",
+      "link": "https://www.kode24.no/artikkel/microsoft-vil-forby-selvutviklende-ki/280596",
+      "source": "Kode24",
+      "summary": "Såkalt rekursiv selvforbedring blir allerede brukt, men kan bli skummelt, mener Microsoft-topp.",
+      "published": "2026-12-09T07:39:15Z"
+    },
+    {
+      "id": "bb6419a706d988f459989ba83b42d1e4e0e8fc7b",
+      "title": "NAV: IT-arbeidssøkere har økt med en tredjedel på to år",
+      "link": "https://www.kode24.no/artikkel/nav-it-arbeidssokere-har-okt-med-en-tredjedel-pa-to-ar/280365",
+      "source": "Kode24",
+      "summary": "Antallet arbeidssøkende IT-folk fortsetter å øke, men stillingsmarkedet holder seg omtrent på nivå med i fjor.",
+      "published": "2026-12-09T04:00:00Z"
+    },
+    {
+      "id": "17310eeb8209f8c63af9e319f71e26daf26b9891",
+      "title": "Secure your repository in two minutes with gh secure",
+      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "GitHub Blog",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+      "published": "2026-12-08T20:06:26Z",
+      "image": "https://blog.github.com/media/blog/secure-your-repository-in-two-minutes-gh-secure/image-gh-secure-features.png"
+    },
     {
       "id": "a29d4b2775151b8cdfda79d3e6c2e5ba86b2779a",
       "title": "Nær 80 prosent sier KI har økt stresset på jobb",
@@ -123,54 +197,6 @@
       "published": "2026-12-04T11:30:00Z"
     },
     {
-      "id": "cb9152c542f08cf773c4f6c119b576c73f01b003",
-      "title": "Snur etter kritikk: Beholder ingeniør­utdanning",
-      "link": "https://www.kode24.no/artikkel/snur-etter-kritikk-beholder-ingeniorutdanning/280228",
-      "source": "Kode24",
-      "summary": "Arbeiderpartiets stortingsgruppe vil beholde rammeplanen for ingeniørutdanningene etter kraftige protester fra fagforeninger og universitetssektoren.",
-      "published": "2026-12-04T10:00:00Z"
-    },
-    {
-      "id": "c44ba4ab89b78d458c858404706fbf8f7020488f",
-      "title": "NSM advarer om KI-utvikling: – Må starte umiddelbart",
-      "link": "https://www.kode24.no/artikkel/nsm-advarer-om-ki-utvikling-ma-starte-umiddelbart/280281",
-      "source": "Kode24",
-      "summary": "Nasjonal sikkerhetsmyndighet (NSM) er bekymret over den raske utviklingen av kunstig intelligens og anbefaler fire steg for en snarlig overgang til kvantesikker kryptografi.",
-      "published": "2026-12-04T07:55:00Z"
-    },
-    {
-      "id": "074306d2bcdf5f2d6edaa362402f3291c10d7171",
-      "title": "– Norske utviklere blir rødere og rødere",
-      "link": "https://www.kode24.no/artikkel/norske-utviklere-blir-rodere-og-rodere/280244",
-      "source": "Kode24",
-      "summary": "Stadig flere norske utviklere organiserer seg, og Ole Petter tror han vet hvorfor.",
-      "published": "2026-12-04T04:00:00Z"
-    },
-    {
-      "id": "3679b486cfc5ef42d776984ccb87fde7fd9d5292",
-      "title": "KI knekker krypto­grafi: Ber utviklere ta grep",
-      "link": "https://www.kode24.no/artikkel/ki-knekker-kryptografi-ber-utviklere-ta-grep/280234",
-      "source": "Kode24",
-      "summary": "– Sist bransjen måtte bytte en algoritme, gikk det tolv år fra første angrep til nettleserne stengte døra, skriver Dima Vasilenko. – Den tida har vi ikke nå.",
-      "published": "2026-12-03T13:02:47Z"
-    },
-    {
-      "id": "644d369e02ec90c8be7c0a07c506709085e7ec3d",
-      "title": "216 innspill til ny KI-strategi: – Må innføres sammen med de ansatte",
-      "link": "https://www.kode24.no/artikkel/216-innspill-til-ny-ki-strategi-ma-innfores-sammen-med-de-ansatte/279973",
-      "source": "Kode24",
-      "summary": "Suverenitet, ansvarlig bruk og teknologisk kappløp. Innspillene til ny KI-strategi for Norge er mange. – KI kan utføre oppgaver for mennesker, men ikke leve deres liv, sier filosof.",
-      "published": "2026-12-03T10:33:11Z"
-    },
-    {
-      "id": "28bf56813d99b0cdccad5a11adf10608d6752241",
-      "title": "Stanser utdanning for utviklere – mener jobbutsiktene er dårlige",
-      "link": "https://www.kode24.no/artikkel/stanser-utdanning-for-utviklere-mener-jobbutsiktene-er-darlige/280212",
-      "source": "Kode24",
-      "summary": "Det globale selskapet Zoho setter utdanningsprogrammet sitt for utviklere på vent, da de ikke har troa på at studentene vil få jobb etter endt utdanning.",
-      "published": "2026-12-03T10:06:43Z"
-    },
-    {
       "id": "5725bdac12bda83c40b8ce5d0a5769c3913fa213",
       "title": "How do you build securely when AI is writing more of the code?",
       "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
@@ -222,33 +248,6 @@
       "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog.",
       "published": "2026-11-24T16:00:00Z",
       "image": "https://blog.github.com/wp-content/uploads/2026/11/Universe-4-4.jpg"
-    },
-    {
-      "id": "b34c3fc7bcf60177235fdc8f812e92ef6db8f8bd",
-      "title": "The best things in open source are built together",
-      "link": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-      "source": "GitHub Blog",
-      "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog.",
-      "published": "2026-11-19T16:00:00Z",
-      "image": "https://i.ytimg.com/vi/dcLy_Tq8LO4/hqdefault.jpg"
-    },
-    {
-      "id": "ab961f688eb421502a2a97ba977db3971cb228b2",
-      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-      "link": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-      "source": "GitHub Blog",
-      "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes....",
-      "published": "2026-11-17T18:29:29Z",
-      "image": "https://blog.github.com/wp-content/uploads/2026/11/01-participating-projects.png"
-    },
-    {
-      "id": "1f29bad36629b95537410fb48545e378ef5dd710",
-      "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "link": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-      "source": "GitHub Blog",
-      "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog.",
-      "published": "2026-11-17T18:20:40Z",
-      "image": "https://blog.github.com/wp-content/uploads/2026/11/ahp-protocol-state.png"
     },
     {
       "id": "ce9049d4911a18c8a213ae55b3901a5b1be3ecc6",
