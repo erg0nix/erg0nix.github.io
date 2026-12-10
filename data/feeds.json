@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-12-09T20:15:14.443409Z",
+  "generated_at": "2026-12-10T22:10:13.901140Z",
   "items": [
+    {
+      "id": "bd122ad51927d05e271da82a90f5091ea044c4a9",
+      "title": "23 prosent færre på IT-studier nå enn for bare to år siden",
+      "link": "https://www.kode24.no/artikkel/23-prosent-faerre-pa-it-studier-na-enn-for-bare-to-ar-siden/280719",
+      "source": "Kode24",
+      "summary": "Nye tall fra HK-dir viser at nedgangen på norske IT-studier fortsetter, og poenggrensene faller samtidig.",
+      "published": "2026-12-10T11:49:34Z"
+    },
+    {
+      "id": "be3b891a1b776655b581113e59f3f847f840a1d0",
+      "title": "Kritisk .NET-feil angripes kort tid etter den ble kjent",
+      "link": "https://www.kode24.no/artikkel/kritisk-net-feil-angripes-kort-tid-etter-den-ble-kjent/280715",
+      "source": "Kode24",
+      "summary": "NemesIIS-sårbarheten er lett å utnytte, ifølge sikkerhetsanalytikere.",
+      "published": "2026-12-10T10:03:43Z"
+    },
+    {
+      "id": "9022e25908f1f5fabac62d1b1bf62d67cc63be2e",
+      "title": "Må gi fra seg FinnPluss.no til Finn.no",
+      "link": "https://www.kode24.no/artikkel/ma-gi-fra-seg-finnplussno-til-finnno/280553",
+      "source": "Kode24",
+      "summary": "Finn.no-eier Vend Marketplaces mente domenet FinnPluss.no lå for tett opptil varemerket deres, og fikk medhold.",
+      "published": "2026-12-10T09:54:25Z"
+    },
+    {
+      "id": "8fb24a4d2cf8c554556a69ba52086f418405859e",
+      "title": "Meta vil ta jule­handelen din i år: Muse ute i Norge",
+      "link": "https://www.kode24.no/artikkel/meta-vil-ta-julehandelen-din-i-ar-muse-ute-i-norge/280701",
+      "source": "Kode24",
+      "summary": "Hevder at Muse er mye enklere å bruke enn konkurrentene, men fremstår ganske lik.",
+      "published": "2026-12-10T08:45:17Z"
+    },
+    {
+      "id": "4f1714d0dd7104b41d26069985e000bac5f69faa",
+      "title": "EU-domstol avviste Meta-søksmål: – Gode nyheter for personvern",
+      "link": "https://www.kode24.no/artikkel/eu-domstol-avviste-meta-soksmal-gode-nyheter-for-personvern/280690",
+      "source": "Kode24",
+      "summary": "– Styrke den enkeltes kontroll over egne personopplysninger på internett, mener Datatilsynet.",
+      "published": "2026-12-10T07:44:40Z"
+    },
+    {
+      "id": "cde43caefbde3031214696f3953342c2bd7d52e2",
+      "title": "Noen ansatte bruker over én million kroner i året på KI",
+      "link": "https://www.kode24.no/artikkel/noen-ansatte-bruker-over-en-million-kroner-i-aret-pa-ki/280112",
+      "source": "Kode24",
+      "summary": "– Og mens noen ledere setter månedlige kostnadstak, gir andre de ansatte nærmest frie tøyler, skriver Nils Brede Moe i Sintef.",
+      "published": "2026-12-10T04:00:00Z"
+    },
+    {
+      "id": "a5dafa940ea817b3d9e239c6c4cb81eea02e81fa",
+      "title": "GitHub availability report: November 2026",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "source": "GitHub Blog",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+      "published": "2026-12-10T01:36:41Z",
+      "image": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png"
+    },
     {
       "id": "87511388ce71f874655f6ca643ab55899bcf4992",
       "title": "Creative coding from algoraves to quantum computing",
@@ -149,54 +206,6 @@
       "published": "2026-12-07T09:11:43Z"
     },
     {
-      "id": "c11b7d44a155cf0b7abb2d8d914490e18ae1f23a",
-      "title": "NSA vurderer å regulere KI-knekking av kryptering",
-      "link": "https://www.kode24.no/artikkel/nsa-vurderer-a-regulere-ki-knekking-av-kryptering/280413",
-      "source": "Kode24",
-      "summary": "Kan kreve at de får vite om funn før noen andre.",
-      "published": "2026-12-07T08:19:49Z"
-    },
-    {
-      "id": "3e0e4b6ac1fe2372463850b106747c7fc1ba92a6",
-      "title": "Fixit angrepet: – Koordinert og automatisert",
-      "link": "https://www.kode24.no/artikkel/fixit-angrepet-koordinert-og-automatisert/280397",
-      "source": "Kode24",
-      "summary": "Appen som brukes av svært mange norske frisører har stengt ned etter angrepet.",
-      "published": "2026-12-07T07:36:17Z"
-    },
-    {
-      "id": "1e526436be9561a74442380ae5dcf7c9d7983e2b",
-      "title": "Fra KI-skeptikere til brukere: – Ganske tåpelig å ikke bruke det",
-      "link": "https://www.kode24.no/artikkel/fra-ki-skeptikere-til-brukere-ganske-tapelig-a-ikke-bruke-det/279331",
-      "source": "Kode24",
-      "summary": "I februar fryktet norske Highsoft for å sage over sin egen grein med KI-produkter. Nå er det KI de satser på, i både produkter og arbeidet.",
-      "published": "2026-12-07T04:00:00Z"
-    },
-    {
-      "id": "63adef9808fd5e2a156aed83043b0d55c4103dc8",
-      "title": "Derfor bruker UiO kinesiske DeepSeek: – Sparer penger",
-      "link": "https://www.kode24.no/artikkel/derfor-bruker-uio-kinesiske-deepseek-sparer-penger/279181",
-      "source": "Kode24",
-      "summary": "Uten internett er det trygt å bruke DeepSeek lokalt, mener IT-sikkerhetssjef Espen Grøndahl. – Det som kan utgjøre en risiko er om det finnes «bias» i modellen.",
-      "published": "2026-12-04T13:30:00Z"
-    },
-    {
-      "id": "db22a1bee20c4e184d10d538377f2162aefe7715",
-      "title": "Kina advarer mot «teknologisk jernteppe»",
-      "link": "https://www.kode24.no/artikkel/kina-advarer-mot-teknologisk-jernteppe/280363",
-      "source": "Kode24",
-      "summary": "Kina advarer mot det de kaller for et «teknologisk jernteppe» i KI-kappløpet. De viser til planene om å skjerpe eksportrestriksjonene for databrikker.",
-      "published": "2026-12-04T13:13:18Z"
-    },
-    {
-      "id": "f1cf4aa9a1771623a9c02e9b5e780f80cb1938e8",
-      "title": "Sonar-toppen går mot strømmen: Tror ikke KI tar utviklerjobbene",
-      "link": "https://www.kode24.no/artikkel/sonar-toppen-gar-mot-strommen-tror-ikke-ki-tar-utviklerjobbene/280305",
-      "source": "Kode24",
-      "summary": "KI skriver stadig mer kode, men det betyr ikke at utviklere blir overflødige, mener Tariq Shaukat, sjef i programvareselskapet Sonar.",
-      "published": "2026-12-04T11:30:00Z"
-    },
-    {
       "id": "5725bdac12bda83c40b8ce5d0a5769c3913fa213",
       "title": "How do you build securely when AI is writing more of the code?",
       "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
@@ -239,15 +248,6 @@
       "source": "GitHub Blog",
       "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
       "published": "2026-11-25T15:00:00Z"
-    },
-    {
-      "id": "e786fe05bf48790de0e183ed34ba3542e8df7352",
-      "title": "These are the gifts developers will actually want",
-      "link": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-      "source": "GitHub Blog",
-      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog.",
-      "published": "2026-11-24T16:00:00Z",
-      "image": "https://blog.github.com/wp-content/uploads/2026/11/Universe-4-4.jpg"
     },
     {
       "id": "ce9049d4911a18c8a213ae55b3901a5b1be3ecc6",
