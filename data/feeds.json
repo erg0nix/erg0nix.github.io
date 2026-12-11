@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-10T22:10:13.901140Z",
+  "generated_at": "2026-12-11T23:01:24.324843Z",
   "items": [
+    {
+      "id": "2ee84fe648f03c2100ea3d7b1c86877f2efc7f3f",
+      "title": "Anthropic i Oslo: Slik bruker du agenter nå",
+      "link": "https://www.kode24.no/artikkel/anthropic-i-oslo-slik-bruker-du-agenter-na/280582",
+      "source": "Kode24",
+      "summary": "Siste skrik innen agentisk koding er multiagenter i system, og å sette mål framfor å prompte eller lage loop, ifølge Anthropic. Men det vil ta tid før alle norske aktører kommer så langt.",
+      "published": "2026-12-11T13:39:00Z"
+    },
+    {
+      "id": "5da601287695318e6f2af17f6843f4c5296588e4",
+      "title": "Kodak gjenoppliver mikrofilm – som sikkerhetstiltak",
+      "link": "https://www.kode24.no/artikkel/kodak-gjenoppliver-mikrofilm-som-sikkerhetstiltak/280834",
+      "source": "Kode24",
+      "summary": "Langtidslagring skal tilbake på analoge mikrofilmruller for dem som virkelig vil sikre seg mot datainnbrudd, melder selskapet.",
+      "published": "2026-12-11T12:04:09Z"
+    },
+    {
+      "id": "0da7c636d129b4351c1d176f487aba77d213d55c",
+      "title": "Én av fem ansatte tjenestegjør i det ukrainske forsvaret: – Det har aldri vært aktuelt å legge ned",
+      "link": "https://www.kode24.no/artikkel/en-av-fem-ansatte-tjenestegjor-i-det-ukrainske-forsvaret-det-har-aldri-vaert-aktuelt-a-legge-ned/280770",
+      "source": "Kode24",
+      "summary": "Hos Innocode kombinerer flere utviklere jobben med å tjenestegjøre i det ukrainske forsvaret. Der kan de ikke verken bruke KI eller Google fordi systemene de jobber med er graderte.",
+      "published": "2026-12-11T09:38:06Z"
+    },
+    {
+      "id": "cb199b2576047ecdfefb0e37369f0f6e5e6a3495",
+      "title": "Lønnstrøbbel for kommunalt ansatte",
+      "link": "https://www.kode24.no/artikkel/lonnstrobbel-for-kommunalt-ansatte/280822",
+      "source": "Kode24",
+      "summary": "Flere banker er rammet av driftsproblemer.",
+      "published": "2026-12-11T07:47:51Z"
+    },
+    {
+      "id": "e6812f4ffb56ae1c96593a92c080b9d043ece090",
+      "title": "Hva skal vi snakke om på kode24-dagen i 2027?",
+      "link": "https://www.kode24.no/artikkel/hva-skal-vi-snakke-om-pa-kode24-dagen-i-2027/280799",
+      "source": "Kode24",
+      "summary": "– Nei, det er ikke et retorisk spørsmål, jeg mener det; hva skal vi snakke om? spør Ole Petter i ukas nyhetsbrev, og håper du har forslag.",
+      "published": "2026-12-11T04:00:00Z"
+    },
+    {
+      "id": "59fc5bbf3609b564ffac337ca4061cfe80c8e319",
+      "title": "Update on the May 2026 GitHub security incident",
+      "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub Blog",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
+      "published": "2026-12-10T22:01:44Z"
+    },
     {
       "id": "bd122ad51927d05e271da82a90f5091ea044c4a9",
       "title": "23 prosent færre på IT-studier nå enn for bare to år siden",
@@ -157,22 +205,6 @@
       "published": "2026-12-08T07:40:58Z"
     },
     {
-      "id": "17be60ef99e939cf6e22a9ec518e7135333db93b",
-      "title": "Storavis saksøker Grok-skaperen",
-      "link": "https://www.kode24.no/artikkel/storavis-saksoker-grok-skaperen/280496",
-      "source": "Kode24",
-      "summary": "The New York Times krever betalt av SpaceXSI for treningsdata.",
-      "published": "2026-12-08T07:36:01Z"
-    },
-    {
-      "id": "ce72d21a6c5ee69fb756c0705af0850ccddace64",
-      "title": "Nav innfører token-grense",
-      "link": "https://www.kode24.no/artikkel/nav-innforer-token-grense/280359",
-      "source": "Kode24",
-      "summary": "Tidligere kunne Nav-utviklere boltre seg med 800 dollar til tokens i måneden. Nå er standardgrensa satt til 150 dollar. Vil de ha mer, må de forklare hvorfor.",
-      "published": "2026-12-08T04:00:00Z"
-    },
-    {
       "id": "18d70e12a014ceb493ecb893a79720b18fb357d4",
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
@@ -180,30 +212,6 @@
       "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The...",
       "published": "2026-12-07T16:54:29Z",
       "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png"
-    },
-    {
-      "id": "4edfd9c407cd0f97ed05aaeb9e0bf883e90b1f65",
-      "title": "Vibbekodings-tjenesten Anything legger ned",
-      "link": "https://www.kode24.no/artikkel/vibbekodings-tjenesten-anything-legger-ned/280442",
-      "source": "Kode24",
-      "summary": "Legger ned bare ett år etter at selskapet ble verdsatt til 100 millioner dollar.",
-      "published": "2026-12-07T12:48:12Z"
-    },
-    {
-      "id": "7b8ebdd7fc28eae7b2517d7ea7b5639e9e285bd0",
-      "title": "– Jeg tror ikke bransjen kan fortsette som før",
-      "link": "https://www.kode24.no/artikkel/jeg-tror-ikke-bransjen-kan-fortsette-som-for/279333",
-      "source": "Kode24",
-      "summary": "Henrik Holum i Bspoke tror utviklere generelt og konsulenter spesielt må endre seg i møte med KI. – Disse endringene gjør vondt, skriver han.",
-      "published": "2026-12-07T10:00:00Z"
-    },
-    {
-      "id": "35c69ea76faceaf4572d08bd459b56ea75d0838e",
-      "title": "Storbritannia vil forby betaling ved løsepenge-virus",
-      "link": "https://www.kode24.no/artikkel/storbritannia-vil-forby-betaling-ved-losepenge-virus/280409",
-      "source": "Kode24",
-      "summary": "Den britiske regjeringen vil forby skoler, kommuner og sykehus å betale løsepenger ved virusangrep. Sikkerhetsekspert Lars Eirik Berg er spent på effekten.",
-      "published": "2026-12-07T09:11:43Z"
     },
     {
       "id": "5725bdac12bda83c40b8ce5d0a5769c3913fa213",
@@ -240,14 +248,6 @@
       "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
       "published": "2026-11-25T16:00:00Z",
       "image": "https://i.ytimg.com/vi/FAjvVlHRfy8/hqdefault.jpg"
-    },
-    {
-      "id": "c75d249f96deb8330db51c50522d3ce7e48a821a",
-      "title": "How to choose the next safe step in application modernization",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-      "source": "GitHub Blog",
-      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
-      "published": "2026-11-25T15:00:00Z"
     },
     {
       "id": "ce9049d4911a18c8a213ae55b3901a5b1be3ecc6",
